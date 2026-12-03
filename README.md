@@ -1,6 +1,6 @@
 # VigilNode — Automated Multi-Protocol Service Availability Telemetry & Live Incident Status Portal
 
-**MCA Capstone Project • Project Owner: Shubham Bind**
+**MCA Capstone Project • Project Owner: krishna sharma**
 
 VigilNode is a full-stack service monitoring, incident triage, alert dispatch, and public status portal supporting **HTTP, HTTPS, TCP, DNS, and SSL/TLS** probes with real-time WebSocket updates and strict two-role RBAC (`ADMIN` and `READ_ONLY_MAINTAINER`).
 
@@ -53,7 +53,7 @@ npm run build && npm run lint
 
 ## Demo Operator Credentials (Seeded on First Boot)
 
-- **Administrator (`ADMIN`)**: `shubham.bind@vigilnode.local` / `Admin@1234`
+- **Administrator (`ADMIN`)**: `krishna.sharma@vigilnode.local` / `Admin@1234`
 - **Maintainer (`READ_ONLY_MAINTAINER`)**: `maintainer@vigilnode.local` / `Viewer@1234`
 
 > Public Status Portal (`/status`) does not require authentication.
